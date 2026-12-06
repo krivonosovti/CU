@@ -1,0 +1,5 @@
+Модель,Test RMSE
+CatBoost baseline,26292.227939352084
+CatBoost tuned,26497.72940311837
+LightGBM baseline,28182.666109626018
+LightGBM tuned,29081.45554099103
